@@ -1,0 +1,14 @@
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+pyautogui>=0.9.54
+
+# Optional — Windows volume
+# pycaw>=20220416
+# comtypes>=1.2.0
+
+# Optional — brightness
+# screen-brightness-control>=0.22.0
+
+# Optional — ML inference
+# tensorflow>=2.13.0   OR   torch>=2.0.0
